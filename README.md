@@ -21,7 +21,7 @@ streamlit run web_sai.py
 
 **Option 3: Full Python path**
 ```bash
-C:/Users/E.vyshnavi/AppData/Local/Programs/Python/Python312/python.exe -m streamlit run web_sai.py
+C:/Users/Lenovo 6NIN/AppData/Local/Programs/Python/Python312/python.exe -m streamlit run web_sai.py
 ```
 
 Then open your browser to: **http://localhost:8501**
